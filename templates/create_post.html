@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Crear Nueva Publicación</h2>
+<form method="POST">
+  <input type="text" name="title" placeholder="Título" required><br>
+  <textarea name="content" placeholder="Contenido" required></textarea><br>
+  <button type="submit">Publicar</button>
+</form>
+{% endblock %}
